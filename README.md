@@ -564,12 +564,10 @@ Have a question, collaboration idea, business inquiry, or technical discussion? 
 
 | Platform | Details |
 |---|---|
-| <img src="docs/icons/mail.svg" width="18" height="18" alt=""/> Email | mayanksingh3132@gmail.com |
-| <img src="docs/icons/globe.svg" width="18" height="18" alt=""/> Portfolio | [mayankdeveloper.site](https://mayankdeveloper.site) |
-| <img src="docs/icons/briefcase.svg" width="18" height="18" alt=""/> LinkedIn | [linkedin.com/in/mynk-dev](https://linkedin.com/in/mynk-dev) |
-| <img src="docs/icons/building.svg" width="18" height="18" alt=""/> Company | [amtechinfo.online](https://amtechinfo.online) |
-| <img src="docs/icons/plane.svg" width="18" height="18" alt=""/> Telegram | [@mayankdeveloper](https://t.me/mayankdeveloper) |
-| <img src="docs/icons/github.svg" width="18" height="18" alt=""/> GitHub | [@mynkdev-21](https://github.com/mynkdev-21) |
+| <img src="docs/icons/mail.svg" width="18" height="18" alt=""/> Email | jitendrasharma3591@gmail.com |
+| <img src="docs/icons/globe.svg" width="18" height="18" alt=""/> Portfolio | [jitendrasharma300.site](https://mayankdeveloper.site) |
+| <img src="docs/icons/briefcase.svg" width="18" height="18" alt=""/> LinkedIn | [linkedin.com/in/jitendra-sharma-1a5a60388](https://linkedin.com/in/mynk-dev) |
+| <img src="docs/icons/building.svg" width="18" height="18" alt=""/> Company | [amtechinfo.online](https://upi.aisolution.in.net) |
 
 ---
 
