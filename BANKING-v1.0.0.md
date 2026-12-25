@@ -1,4 +1,4 @@
-# UPI Gateway SVC v1.0.1
+# UPI Gateway SHPMP v1.0.0
 
 This release adds editable bank configuration drafts. Live payment verification remains manual for UPI merchant accounts. It includes the merchant QR, dashboard and checkout changes. No bank-specific SQL migration is required.
 
