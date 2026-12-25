@@ -46,13 +46,12 @@ Compare billed and verified amounts, open an invoice or review a merchant’s pa
 
 | Guide | Use it for |
 | --- | --- |
-| [Installation wizard](docs/INSTALLATION.md) | PHP extensions, permissions, setup token and installer troubleshooting |
-| [cPanel](docs/CPANEL.md) | Shared hosting, file placement, cron and queue processing |
-| [Ubuntu VPS](docs/VPS.md) | Nginx, PHP-FPM, MySQL, TLS and worker setup |
+| Check The Setup.md for setup on local or server | 
+| Check Docs/cpanle.md for hosting app from cpanel providers|
 
 ## Live demo
 
-[Open the SaaS admin demo](https://upisaas.appnk.site/demo)
+[Open the SaaS admin ](https://example.com/ Or Visit on https://upi.aisolution.in.net)
 
 ---
 
