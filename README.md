@@ -499,8 +499,7 @@ UPI-Gateway-SHPMP/
 
 Need help? We provide free installation guidance for UPI Gateway users.
 
-- **[WhatsApp Installation Support](https://wa.me/916388401024)**
-- **[Open a GitHub issue](https://github.com/mynkdev-21/UPI-Gateway-saas/issues)**
+- **[Open a GitHub issue](https://github.com/jitendrasharma300/UPI-Gateway-SHPMP/issues)**
 
 When asking for help, share your hosting provider, PHP version, deployment type (main domain, subdomain, or subdirectory), and a screenshot of the error.
 
@@ -548,16 +547,16 @@ See [NOTICE](NOTICE) and [third-party notices](THIRD_PARTY_NOTICES.md) for attri
 Have a question, collaboration idea, business inquiry, or technical discussion? Feel free to get in touch.
 
 <p align="center">
-  <a href="mailto:mayanksingh3132@gmail.com">
+  <a href="mailto:jitendrasharma3591@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://linkedin.com/in/mynk-dev">
+  <a href="https:/linkedin.com/in/jitendra-sharma-1a5a60388">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://t.me/mayankdeveloper">
+  <a href="https://t.me/jitendrasharmadev">
     <img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
-  <a href="https://github.com/mynkdev-21">
+  <a href="https://github.com/jitendrasharma300">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
@@ -567,8 +566,8 @@ Have a question, collaboration idea, business inquiry, or technical discussion? 
 | Platform | Details |
 |---|---|
 | <img src="docs/icons/mail.svg" width="18" height="18" alt=""/> Email | jitendrasharma3591@gmail.com |
-| <img src="docs/icons/globe.svg" width="18" height="18" alt=""/> Portfolio | [jitendrasharma300.site](https://mayankdeveloper.site) |
-| <img src="docs/icons/briefcase.svg" width="18" height="18" alt=""/> LinkedIn | [linkedin.com/in/jitendra-sharma-1a5a60388]|
+| <img src="docs/icons/globe.svg" width="18" height="18" alt=""/> Portfolio | [jitendrasharma300.site] |
+| <img src="docs/icons/briefcase.svg" width="18" height="18" alt=""/> LinkedIn | [ linkedin.com/in/jitendra-sharma-1a5a60388 |
 | <img src="docs/icons/building.svg" width="18" height="18" alt=""/> Company | [https://upi.aisolution.in.net] |
 
 ---
@@ -576,7 +575,7 @@ Have a question, collaboration idea, business inquiry, or technical discussion? 
 <p align="center">
   <b>Have an idea? Let's build something great together.</b>
   <br/>
-  <sub>Mayank Singh · Full Stack Developer · Founder @ AmTech INFO</sub>
+  <sub>Jitendra Sharma · Full Stack Developer · Founder @ AISOLUTION.IN.NET</sub>
 </p>
 
 <p align="center">
