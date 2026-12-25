@@ -507,7 +507,7 @@ When asking for help, share your hosting provider, PHP version, deployment type 
 
 ---
 
-## ❤️ Support My Work
+## Support My Work
 
 If you find my projects useful, enjoy using my work, or appreciate the time and effort behind these open-source contributions, consider supporting me with a small donation.
 
