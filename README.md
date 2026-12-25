@@ -461,7 +461,7 @@ composer run test
 ## <img src="docs/icons/folder.svg" width="18" height="18" alt=""/> Project Structure
 
 ```text
-upi-gateway/
+UPI-Gateway-SHPMP/
 │
 ├── app/
 │   ├── Http/
