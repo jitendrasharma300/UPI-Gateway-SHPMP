@@ -90,6 +90,7 @@ Compare billed and verified amounts, open an invoice or review a merchant’s pa
 - Paytm for Business verification integration.
 - Paytm Payment Gateway integration.
 - PhonePe Payment Gateway integration.
+- Direct Banking integration · UPI merchant
 - Manual UTR verification and review fallback.
 
 ### <img src="docs/icons/scale.svg" width="18" height="18" alt=""/> UPI Account Rotation
@@ -238,6 +239,7 @@ DB_PASSWORD=your_password
 | Paytm PG | Hosted Checkout | Merchant-key-signed order status request | Official API |
 | PhonePe PG | Hosted Checkout | OAuth-authenticated order status request | Official API |
 | Generic UPI ID | UPI QR | Manual UTR submission & review | Available |
+|Direct banking integration | Hosted Checkout | Merchant-key-signed order status request | Official API |
 
 **Integration details & security distinction:**
 
