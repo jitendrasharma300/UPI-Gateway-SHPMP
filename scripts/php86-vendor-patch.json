@@ -1,0 +1,60 @@
+[
+  {
+    "path": "vendor/laravel/framework/src/Illuminate/Support/Str.php",
+    "before": "4c9bd077de3fa26d279cdfb71878d9b1a21fed2676c584be4018033f95d4364a",
+    "after": "f1cbfd896228f4fde9da4d5f087aa10e0cf4f4e251aad8c9ebe068573fde094d",
+    "replacements": [
+      {
+        "old": "mb_split('\\s+',",
+        "new": "preg_split('/(*UCP)\\s+/u',",
+        "count": 3
+      },
+      {
+        "old": "mb_split(\"\\s+\",",
+        "new": "preg_split(\"/(*UCP)\\s+/u\",",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "path": "vendor/laravel/framework/src/Illuminate/Database/Eloquent/Concerns/HasGlobalScopes.php",
+    "before": "f10aae6c87cdd84a16f1daa92c99f74abc5bdd25f6b3f2c3cc099f742b7acf77",
+    "after": "62bc49a5be4bed19c48faaedefdcdbe6457e26bf7cb5c0e20caad4b70a260376",
+    "replacements": [
+      {
+        "old": "spl_object_hash($scope)",
+        "new": "sprintf('%016x0000000000000000', spl_object_id($scope))",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "path": "vendor/laravel/framework/src/Illuminate/Support/Onceable.php",
+    "before": "c796fd1a67c401df20e7ff3eb896408480f1844961f3e21e2e6c69d74d678d22",
+    "after": "fca66e30c974e1471155b671db25e8933f5ad2078260bb68cd6836f9a02f6a83",
+    "replacements": [
+      {
+        "old": "spl_object_hash($argument)",
+        "new": "sprintf('%016x0000000000000000', spl_object_id($argument))",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "path": "vendor/psy/psysh/src/Readline/Hoa/Xcallable.php",
+    "before": "29519f3ee1113eff2e91b0bdaabc4d7b8093cc88499f3c794f0fd95e871bbad7",
+    "after": "b4b7397d4b905293b6be7bd34d3679100d293382f0cde6a3c1cb64342e4e71a2",
+    "replacements": [
+      {
+        "old": "\\spl_object_hash($_[0])",
+        "new": "\\sprintf('%016x0000000000000000', \\spl_object_id($_[0]))",
+        "count": 1
+      },
+      {
+        "old": "\\spl_object_hash($_)",
+        "new": "\\sprintf('%016x0000000000000000', \\spl_object_id($_))",
+        "count": 1
+      }
+    ]
+  }
+]
